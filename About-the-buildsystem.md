@@ -14,13 +14,10 @@ And let `<LIBNAME>` be the name of some library a certain feature depends on, e.
   * `ENABLE_<FEATURE>` : whether the user wants to turn off or turn on using a functionality provided by the given library or program (defaults to TRUE)
 
 2. locating dependent libraries necessary to support <FEATURE>
-  * `<LIBNAME>_LIBRARY` :
-  * `<LIBNAME>_LIBRARIES` :
-  * `<LIBNAME>_INCLUDE_DIR` : 
-  * `<LIBNAME>_INCLUDE_DIRS` : 
-  * `<LIBNAME>_DEFINITIONS`  : 
-
-  * `<LIBNAME>_FOUND` : 
+  * `<LIBNAME>_LIBRARIES` : path(s) to libraries for <LIBNAME> itself and all its depending libraries
+  * `<LIBNAME>_INCLUDE_DIRS` : path(s) to directories where to find include files for <LIBNAME>
+  * `<LIBNAME>_DEFINITIONS`  : preprocessor definitions and compiler flags needed by <LIBNAME>
+  * `<LIBNAME>_FOUND` : set to true if <LIBNAME>'s include dirs and libraries were found
 
 3. have we found all libraries at that point so we can support <FEATURE>?
   * `USE_<FEATURE>` : 
