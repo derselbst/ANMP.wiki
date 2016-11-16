@@ -1,0 +1,16 @@
+Unfortunaltely, MIDI is very old and limited, esp. when wanting to use it to recreate soundtracks from videogames:
+
+1. MIDI doesnt support loop markers
+1. MIDI is limited to 16 channels
+
+To handle those issues, ANMP tweaks the MIDI standard in a special way described below.
+
+### 1. Supporting loop markers
+
+ANMP supports making use of individually looped midi tracks. This can be achieved by inserting midi controllers 102 (loop start) and 103 (loop end) into a track. In-between these two CCs, all events in the corresponding midi track and for the corresponding midi channel (i.e. midi channel from CC 102 and CC 103) get looped.
+
+How these controllers have to be inserted, is described in detail in the **Nintendo 64 SDK** section _20.5.1 Loops in the Sequence_. However ANMP does currently (Nov. 2016) not support CC 104 (i.e. loop count) and will probably also never support CC 105.
+
+### 2. Supporting more than 16 channels
+
+todo
