@@ -13,4 +13,6 @@ How these controllers have to be inserted, is described in detail in the **Ninte
 
 ### 2. Supporting more than 16 channels
 
-todo
+**NOT YET IMPLEMENTED!**
+
+Idea: Let each midi track play on its own channel. Therefore MIDI CCs dont update on midi channel but only on the track they are in. NoteOns dont trigger on their channel, but for their track. (TODO: verify that this works for BanjoTooie). To remain backward compatibility to usual midi files, name those specially treated midi files *.mid64*  or *.midi64* (because this method will initially be used for midi files that were taken from the N64)
