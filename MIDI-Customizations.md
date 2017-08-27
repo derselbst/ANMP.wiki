@@ -1,6 +1,7 @@
 Unfortunaltely, MIDI is very old and limited, esp. when wanting to use it to recreate soundtracks from videogames:
 
 1. MIDI doesnt support loop markers
+1. Allow overlapping notes
 1. MIDI is limited to 16 channels
 
 To handle those issues, ANMP tweaks the MIDI standard in a special way described below.
@@ -13,8 +14,13 @@ How these controllers have to be inserted, is described in detail in the **Ninte
 
 *Note: The* **longest loop** *found inside a MIDI will be used as master loop, i.e. for looping back the playhead.*
 
+### 2. Allow overlapping notes
 
-### 2. Supporting more than 16 channels
+ANMP uses [fluidsynth](http://www.fluidsynth.org) for MIDI synthesization. Using fluidsynth's API in a naive manner would kill notes that are playing on the same key and channel (i.e. overlapping).
+
+ANMP handles notes in a FIFO way, i.e. it makes sure, that the first noteon is killed by the first noteoff.
+
+### 3. Supporting more than 16 channels
 
 **NOT YET IMPLEMENTED!**
 
