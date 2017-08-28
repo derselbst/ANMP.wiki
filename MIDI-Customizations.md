@@ -18,7 +18,7 @@ How these controllers have to be inserted, is described in detail in the **Ninte
 
 ANMP uses [fluidsynth](http://www.fluidsynth.org) for MIDI synthesization. Using fluidsynth's API in a naive manner would kill notes that are playing on the same key and channel (i.e. overlapping).
 
-ANMP handles notes in a FIFO way, i.e. it makes sure, that the first noteon is killed by the first noteoff.
+ANMP stacks notes on top of each other (LIFO treatment), i.e. it makes sure, that the first noteon is switched off by the last noteoff, the second noteon is switched off by the second last noteoff, etc.
 
 ### 3. Supporting more than 16 channels
 
