@@ -3,6 +3,7 @@ Unfortunaltely, MIDI is very old and limited, esp. when wanting to use it to rec
 1. MIDI doesnt support loop markers
 1. Allow overlapping notes
 1. MIDI is limited to 16 channels
+1. Supporting a custom low-pass IIR filter
 
 To handle those issues, ANMP tweaks the MIDI standard in a special way described below.
 
@@ -25,3 +26,7 @@ ANMP handles notes in a FIFO way, i.e. it makes sure, that the first noteon is k
 **NOT YET IMPLEMENTED!**
 
 Idea: Let each midi track play on its own channel. Therefore MIDI CCs dont update on midi channel but only on the track they are in. NoteOns dont trigger on their channel, but for their track. (TODO: verify that this works for BanjoTooie). To remain backward compatibility to usual midi files, name those specially treated midi files *.mid64*  or *.midi64* (because this method will initially be used for midi files that were taken from the N64)
+
+### 4. Supporting a custom low-pass IIR filter
+
+ANMP uses fluidsynth's API to manipulate default modulators for providing a custom low-pass filter that is compatible to the filter found in a few of Rareware's N64 games. The filter's cutoff frequency is controlled by MIDI CC 34, while the filters Q is set by CC 33.
