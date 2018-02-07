@@ -30,3 +30,5 @@ Idea: Let each midi track play on its own channel. Therefore MIDI CCs dont updat
 ### 4. Supporting a custom low-pass IIR filter
 
 ANMP uses fluidsynth's API to manipulate default modulators for providing a custom low-pass filter that is compatible to the filter found in a few of Rareware's N64 games. The filter's cutoff frequency is controlled by MIDI CC 34, while the filters Q is set by CC 33.
+
+**Note:** In order to use this feature you must compile against fluidsynth >= 2.0!
