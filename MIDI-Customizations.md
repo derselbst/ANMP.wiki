@@ -13,7 +13,7 @@ ANMP supports making use of individually looped midi tracks. This can be achieve
 
 How these controllers have to be inserted, is described in detail in the **Nintendo 64 SDK** section _20.5.1 Loops in the Sequence_. ANMP supports CC 104 (i.e. loop count) since version 7. Support for CC 105 not planned.
 
-*Note: The* **longest loop** *found inside a MIDI will be used as master loop, i.e. for looping back the playhead (might not always be correct, but mostly works pretty well).*
+*Note: The* **longest loop** *found inside a MIDI will be used as master loop, i.e. for looping back the playhead (Works very well for David Wise's N64 soundtracks like DKR and Dinosaur Planet, but doesn't work well for Grant Kirkhopes N64 themes). In cases where it does not work well on may chose to unroll all MIDI track loops, which can be achieved by setting the "Overriding Loop Count" option from the settings dialog to the desired value.*
 
 ### 2. Allow overlapping notes
 
