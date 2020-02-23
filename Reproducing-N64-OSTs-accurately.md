@@ -5,3 +5,9 @@ Reverb:
  * damping: 0.06
  * width: [0; 2]
  * level: 0.5
+
+Alternatively:
+ * roomsize: 0.8
+ * damping: 0.1
+ * width: 0
+ * level: 0.8
