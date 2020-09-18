@@ -13,7 +13,7 @@ Alternatively (may cause low frequency resonances in fluidsynth>2.1):
  * level: 0.8
 
 Alternatively:
- * roomsize: 0.8
+ * roomsize: 0.7
  * damping: 0.1
  * width: 100
  * level: 0.3
