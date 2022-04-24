@@ -49,3 +49,10 @@ Alternatively:
  * width: 100
  * level: 0.3
 
+
+Alternatively:
+ * roomsize: 0.8
+ * damping: 0.4
+ * width: 0
+ * level: 1
+
