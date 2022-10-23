@@ -40,7 +40,7 @@ Reverb:
 Alternatively:
  * roomsize: 0.8
  * damping: 0.1
- * width: 0
+ * width: 1
  * level: 0.8
 
 Alternatively:
